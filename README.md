@@ -77,6 +77,13 @@ recompensas e relatório para os pais — tudo offline.
   <a href="mailto:rocha.mer21@gmail.com">
     <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-plain.svg" alt="E-mail de Marcelo Santos" height="30" width="40" />
   </a>
+  <a href="https://play.google.com/store/apps/dev?id=7589553657665666931&hl=en-US" target="_blank">
+    <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="Apps de Marcelo Santos na Google Play" height="30" width="40" />
+  </a>
+</p>
+
+<p align="center">
+  📱 Meus apps publicados: <a href="https://play.google.com/store/apps/dev?id=7589553657665666931&hl=en-US">Capixaba Apps &amp; Games na Google Play</a>
 </p>
 
 <p align="center">
