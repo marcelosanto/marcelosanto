@@ -87,6 +87,13 @@ recompensas e relatório para os pais — tudo offline.
 </p>
 
 <p align="center">
+  🧪 Em teste aberto:
+  <a href="https://play.google.com/store/apps/details?id=br.com.capixabaapps.meustreinos&hl=en-US">Meus Treinos</a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.capixabaapps.folioleitor.kxrqmt&hl=en-US">Folio Leitor</a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.capixabaapps.gbaforge&hl=en-US">GBA Forge</a>
+</p>
+
+<p align="center">
   Ou envie um e-mail para: <a href="mailto:rocha.mer21@gmail.com">rocha.mer21@gmail.com</a>
 </p>
 
